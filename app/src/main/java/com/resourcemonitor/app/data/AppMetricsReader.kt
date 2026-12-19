@@ -11,7 +11,7 @@ import android.content.pm.PackageManager
 import android.net.ConnectivityManager
 import android.os.Build
 import android.os.Process
-import android.os.StorageManager
+import android.os.storage.StorageManager
 import android.os.UserHandle
 import java.util.Calendar
 

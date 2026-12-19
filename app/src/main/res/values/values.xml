@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Resource Monitor</string>
+    <color name="window_bg">#070C14</color>
+    <color name="ic_launcher_background">#0B1322</color>
+</resources>
